@@ -1,0 +1,70 @@
+HARBOR CITY: CROWN OF TIDES
+Release Candidate 1.0 | Materials and modifications
+
+Independent project. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
+BUILDINGS
+The five works below are credited to BuildSchem, obtained via Schemcraft under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+Adaptations include Java-to-Bedrock state mapping, partial substitutions for unsupported blocks, placement, paths, local terrain, furnishings, lighting and English signs where applicable. Source notices and prior modification notes are retained. No endorsement is implied.
+
+Ultimate Player Favorite Castle House Survival Base — BuildSchem
+https://schemcraft.com/schematics/ultimate-player-favorite-castle-house-survival-base
+Castle House became the west bank council keep. Adapted its foundation, courtyard and approach.
+
+Ultimate Player Favorite Autumn Maple Cottage Survival Base — BuildSchem
+https://schemcraft.com/schematics/ultimate-player-favorite-autumn-maple-cottage-survival-base
+Autumn Maple Cottage became an east bank ferry lodge. Adapted the terrain and rooms. Reused three maple trees in the courtyard.
+
+Ultimate Cherry Dragon Pagoda Survival Base — BuildSchem
+https://schemcraft.com/schematics/ultimate-cherry-dragon-pagoda-survival-base
+Cherry Dragon Pagoda became the west bank academy. Adapted the entrance, circulation and grounds. Reused four trees near the academy.
+
+Ultimate Medieval Shipwright Hall Survival Base — BuildSchem
+https://schemcraft.com/schematics/ultimate-medieval-shipwright-hall-survival-base
+Shipwright Hall became the west bank workshop. Reworked the waterfront roof, gable, high windows and access to the docks.
+
+Ultimate Medieval Bakery Survival House — BuildSchem
+https://schemcraft.com/schematics/ultimate-medieval-bakery-survival-house
+Medieval Bakery became the harbor guildhall. Added an archive mezzanine, skylights and bell pavilion.
+
+VEGETATION
+WorldPainter Trees. Copyright (c) 2023 sijmen_v_b. MIT License. Species placement, block mapping, ground levels and sightlines adapted for this terrain.
+https://github.com/sijmenvb/worldpainter-trees/blob/9c3a6f54cc488c58d08ffc2fc84a95777c6cc3a4/LICENSE
+
+SHIP
+Kenney, Pirate Kit 2.1, ship-large. CC0 1.0. Scaled and reoriented, converted into block geometry. Sails, rigging, deck, boarding and cabins adapted.
+https://kenney.nl/assets/pirate-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+
+TERRAIN
+Elevation data courtesy of the U.S. Geological Survey, The National Map, 3D Elevation Program (3DEP), Grand Canyon area, Arizona. Image service sample acquired 5 December 2026, 160 x 128 cells. Local relief was resampled at several scales for slope and shoreline detail. The city is fictional.
+https://www.usgs.gov/3d-elevation-program
+
+PROJECT
+The eleven peaks, city routes, original structures, guardian logic, clues and upgrades combine human direction and playtesting with AI design, programming, construction and review. The harbor warehouses, cranes, couriers, halls, lodgings, lanterns and benches also draw on earlier studio components. WorldEdit assisted historical assembly. Chunker supported isolated Java previews. The chicken shop uses an original design. No third-party film footage or reference video is included. Original source notices are retained in the studio archive. Preserve credit and license notices with the work.
+
+
+MIT License
+
+Copyright (c) 2023 sijmen_v_b
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
